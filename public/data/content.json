@@ -1,0 +1,306 @@
+{
+  "site": {
+    "language": "en",
+    "name": "Dixie Commons Animal Hospital",
+    "tagline": "Family Owned. Family Operated.",
+    "established": "2011",
+    "logo": "images/client/logo.png",
+    "logoAlt": "Dixie Commons Animal Hospital logo",
+    "phone": "(386) 437-6075",
+    "phoneHref": "tel:+13864376075",
+    "whatsappNumber": "13864376075",
+    "whatsappHref": "https://wa.me/13864376075",
+    "email": "Dixie.Commons@Gmail.com",
+    "fax": "(386) 437-6456",
+    "address": {
+      "street": "32 Caroline St",
+      "city": "Bunnell",
+      "state": "FL",
+      "zip": "32110",
+      "full": "32 Caroline St, Bunnell, FL 32110"
+    },
+    "mapEmbed": "https://www.google.com/maps?q=Dixie+Commons+Animal+Hospital,+32+Caroline+St,+Bunnell,+FL+32110&output=embed",
+    "mapLink": "https://www.google.com/maps/search/?api=1&query=Dixie+Commons+Animal+Hospital+32+Caroline+St+Bunnell+FL+32110",
+    "serviceAreas": ["Bunnell", "Daytona North", "Flagler Beach", "Ormond Beach", "Palm Coast"],
+    "social": [
+      { "label": "Facebook", "href": "https://www.facebook.com/pages/Dixie-Commons-Animal-Hospital/224172801029302" },
+      { "label": "X / Twitter", "href": "https://twitter.com/@FlaglerVet" }
+    ]
+  },
+  "topbar": {
+    "message": "Serving Bunnell and the Flagler coast since 2011",
+    "emailLabel": "Email the hospital"
+  },
+  "nav": [
+    { "label": "Our Family", "href": "#family" },
+    { "label": "Services", "href": "#services" },
+    { "label": "Care Guides", "href": "#care" },
+    { "label": "Visit Us", "href": "#visit" },
+    { "label": "Request a Visit", "href": "#appointment", "cta": true }
+  ],
+  "hero": {
+    "eyebrow": "Veterinary hospital in Bunnell, Florida",
+    "title": "Your pet is family. We treat them that way.",
+    "text": "Dixie Commons Animal Hospital is the family owned practice of Dr. Janet Brown, serving Bunnell, Palm Coast, Flagler Beach and the surrounding coast since 2011. Thoughtful medicine, honest guidance, and a team that knows your pet by name.",
+    "primaryCta": { "label": "Request an appointment", "href": "#appointment" },
+    "secondaryCta": { "label": "Call (386) 437-6075", "href": "tel:+13864376075" },
+    "image": "images/client/patient-puppy.jpg",
+    "imageAlt": "Chocolate Labrador puppy looking up, photographed at the hospital",
+    "badge": {
+      "title": "Since 2011",
+      "text": "Family owned and operated in Bunnell"
+    },
+    "highlights": [
+      "Family owned since 2011",
+      "In-house lab and digital diagnostics",
+      "Boarding, grooming and house calls"
+    ]
+  },
+  "quickInfo": [
+    {
+      "icon": "clock",
+      "title": "Our hours",
+      "lines": ["Mon, Tue, Thu, Fri: 9am - 6pm", "Wed and Sat: 9am - 1pm"],
+      "note": "Sunday closed",
+      "link": { "label": "See all hours", "href": "#visit" }
+    },
+    {
+      "icon": "pin",
+      "title": "Find us",
+      "lines": ["32 Caroline St", "Bunnell, FL 32110"],
+      "note": "Just off I-95, Exit 278",
+      "link": { "label": "Get directions", "href": "https://www.google.com/maps/search/?api=1&query=Dixie+Commons+Animal+Hospital+32+Caroline+St+Bunnell+FL+32110" }
+    },
+    {
+      "icon": "chat",
+      "title": "Talk to a person",
+      "lines": ["(386) 437-6075", "Dixie.Commons@Gmail.com"],
+      "note": "Non-urgent requests welcome",
+      "link": { "label": "Request a visit", "href": "#appointment" }
+    }
+  ],
+  "family": {
+    "eyebrow": "Our family",
+    "title": "A neighborhood practice, run by a real family",
+    "paragraphs": [
+      "Dr. Janet Brown and her husband Keith opened Dixie Commons Animal Hospital in 2011 with a simple promise: give every pet the same careful attention they would want for their own. Their daughter Katie grew up in the practice and now works alongside them, along with groomer Pam Eades and a small, steady team of animal lovers.",
+      "Dr. Brown earned her Doctor of Veterinary Medicine from the University of Parma in Italy and has practiced for more than 28 years across New York, Massachusetts, Connecticut, South Carolina, Pennsylvania and Central Florida. That experience shows up in the quiet details, from a thorough wellness exam to a clear explanation of what comes next.",
+      "We are still a family practice on purpose. You will see familiar faces, reach a person who knows your pet's history, and get straight answers about their care."
+    ],
+    "image": "images/client/dr-janet-brown.jpg",
+    "imageAlt": "Dr. Janet Brown holding a tabby cat",
+    "imageCaption": "Dr. Janet Brown, Practice Owner",
+    "quote": {
+      "text": "Our family feels that it is our privilege to care for you and your pets.",
+      "attribution": "Dr. Janet Brown and the Dixie Commons family"
+    },
+    "stats": [
+      { "value": "2011", "label": "Caring for the coast since" },
+      { "value": "28+", "label": "Years of veterinary experience" },
+      { "value": "20", "label": "Services under one roof" },
+      { "value": "5", "label": "Communities served" }
+    ]
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Complete care, clearly organized",
+    "intro": "From routine wellness visits to advanced diagnostics and a comfortable place to stay, everything your pet needs is here. Choose a category to see what is included.",
+    "categories": [
+      {
+        "id": "medical",
+        "tab": "Medical & Preventive",
+        "icon": "heart",
+        "title": "Medical and preventive care",
+        "description": "The everyday medicine that keeps pets healthy through every stage of life.",
+        "items": [
+          { "name": "Wellness exams", "text": "A full nose-to-tail check, weight and nutrition review, and a plan for the year ahead." },
+          { "name": "Vaccinations", "text": "Core and lifestyle vaccines tailored to your pet's age, health and risk." },
+          { "name": "Puppy and kitten care", "text": "First visits, vaccine series, deworming and gentle guidance for new pet parents." },
+          { "name": "Senior care", "text": "Earlier screening and comfort-focused care for older dogs and cats." },
+          { "name": "Parasite prevention and control", "text": "Flea, tick, heartworm and intestinal parasite protection built around your routine." },
+          { "name": "Nutritional counseling", "text": "Practical feeding and weight guidance, including therapeutic diets when needed." },
+          { "name": "Pain management", "text": "Thoughtful relief for acute injuries and long-term joint or chronic pain." },
+          { "name": "Microchipping", "text": "Permanent identification that gives a lost pet a much better chance of coming home." },
+          { "name": "Hospice and euthanasia services", "text": "Compassionate end-of-life support for your pet and your family." }
+        ]
+      },
+      {
+        "id": "advanced",
+        "tab": "Diagnostics & Surgery",
+        "icon": "pulse",
+        "title": "Diagnostics, surgery and advanced care",
+        "description": "In-house tools and experienced hands, so answers come faster and treatment starts sooner.",
+        "items": [
+          { "name": "In-house laboratory", "text": "IDEXX LaserCyte DX and Catalyst One analyzers deliver bloodwork results during your visit." },
+          { "name": "Radiology (X-rays)", "text": "Imaging to evaluate bones, organs and soft tissue when something is not right." },
+          { "name": "Dental care", "text": "Cleanings, extractions and at-home dental guidance for healthier teeth and gums." },
+          { "name": "Surgery", "text": "Routine and soft tissue procedures with careful monitoring before, during and after." },
+          { "name": "Anesthesia", "text": "Individualized protocols and close monitoring for the safety of every patient." },
+          { "name": "Blood transfusions", "text": "Screened blood products and experienced transfusion medicine for critical patients." }
+        ]
+      },
+      {
+        "id": "comfort",
+        "tab": "Boarding, Grooming & More",
+        "icon": "home",
+        "title": "Boarding, grooming and care beyond the exam room",
+        "description": "The practical services that make caring for a pet easier, whether you are traveling or staying close to home.",
+        "items": [
+          { "name": "Boarding", "text": "Clean, comfortable accommodations with staff who learn your pet's routine and needs." },
+          { "name": "Grooming", "text": "Professional grooming and breed-appropriate trims from a groomer with 40+ years of experience." },
+          { "name": "Bathing", "text": "Cleansing and medicated baths, nail trims and dematting for skin and coat health." },
+          { "name": "House calls", "text": "In-home visits for pets who travel poorly or families who need a helping hand." },
+          { "name": "Fully stocked pharmacy", "text": "Prescriptions and preventives dispensed on site, with an online store available too." }
+        ]
+      }
+    ],
+    "note": {
+      "text": "Not sure which service you need? Tell us what is going on and we will point you in the right direction.",
+      "link": { "label": "Ask the team", "href": "#appointment" }
+    }
+  },
+  "team": {
+    "eyebrow": "The people you will meet",
+    "title": "Familiar faces, real experience",
+    "intro": "A small team that works together closely, so your pet's care stays consistent from the front desk to the treatment room.",
+    "members": [
+      {
+        "name": "Dr. Janet Brown",
+        "role": "Practice Owner, DVM",
+        "bio": "Born and raised on Long Island, Dr. Brown studied psychology at the University of Wisconsin and earned her veterinary degree in Parma, Italy. She has practiced for more than 28 years and opened Dixie Commons with Keith in 2011.",
+        "image": "images/client/dr-janet-brown.jpg",
+        "imageAlt": "Dr. Janet Brown holding a tabby cat",
+        "focus": "center 18%"
+      },
+      {
+        "name": "Keith Brown",
+        "role": "Co-founder and Hospital Operations",
+        "bio": "Keith grew up in western Pennsylvania and studied business at Indiana University of Pennsylvania. He keeps the practice running day to day and is usually the person who remembers your pet's name first.",
+        "image": null,
+        "imageAlt": "",
+        "initials": "KB"
+      },
+      {
+        "name": "Katie Brown",
+        "role": "Client Care and Communications",
+        "bio": "Katie was raised in Port Orange and graduated from New York University in 2015. She grew up around the practice and helps families feel informed and at ease from their first phone call.",
+        "image": "images/client/katie-brown.jpg",
+        "imageAlt": "Katie Brown kneeling with a black dog at the hospital",
+        "focus": "center 8%"
+      },
+      {
+        "name": "Pam Eades",
+        "role": "Professional Groomer",
+        "bio": "Pam brings more than 40 years of grooming experience to Dixie Commons. She handles everything from routine trims and baths to dematting and nervous first-timers.",
+        "image": null,
+        "imageAlt": "",
+        "initials": "PE"
+      }
+    ]
+  },
+  "care": {
+    "eyebrow": "Care guides and questions",
+    "title": "Good information, without the runaround",
+    "intro": "A few straight answers to the questions we hear most. If yours is not here, call us or send a request and a real person will help.",
+    "guides": [
+      {
+        "q": "Why do vaccines still matter?",
+        "a": "Vaccines train your pet's immune system before it meets a serious disease. Core vaccines protect against illnesses like distemper, parvovirus and rabies that can be life threatening or expensive to treat. We tailor the schedule to your pet's age, lifestyle and health, and we are glad to talk through any concerns rather than simply handing you a list."
+      },
+      {
+        "q": "How should I prepare for a wellness exam?",
+        "a": "Bring any prior records if you are a new client, a list of current medications and preventives, and a note about changes in appetite, water intake, energy or behavior. For cats, a secure carrier and a towel over it can make the car ride calmer. Arrive a few minutes early so your pet has time to settle."
+      },
+      {
+        "q": "What should I bring for boarding?",
+        "a": "Bring your pet's regular food to avoid stomach upset, any medications with clear dosing instructions, and a labeled leash or carrier. We welcome questions about special diets, health needs and facility tours. Call ahead so we can confirm space and go over what your pet needs during their stay."
+      },
+      {
+        "q": "How do I prepare my pet for grooming?",
+        "a": "A short walk before the appointment helps burn off nervous energy. Let us know about mats, sensitive areas, skin conditions or past grooming stress. If your pet has never been groomed, book a simple bath and trim first so the experience stays positive."
+      },
+      {
+        "q": "Do you offer house calls?",
+        "a": "Yes. House calls are available for pets who get anxious in the car, for multi-pet households, and for families who need a little extra help. Availability depends on the schedule and your location within our service area, so send a request with your address and we will confirm."
+      },
+      {
+        "q": "What happens during a dental cleaning?",
+        "a": "Your pet is placed under anesthesia with careful monitoring. We scale and polish the teeth, take dental X-rays when needed, and address problem teeth. Before the procedure we review bloodwork and talk with you about the plan, the risks and what aftercare will look like."
+      },
+      {
+        "q": "How do I request an appointment?",
+        "a": "Use the request form on this page, call (386) 437-6075, or message us on WhatsApp. Tell us the service, your preferred day and time, and a little about your pet. We will confirm the details with you directly. The form is a request, not a confirmed booking, and it is not for emergencies."
+      },
+      {
+        "q": "What should I do in an emergency?",
+        "a": "Call us right away at (386) 437-6075 so we can advise you. If we are closed, or if your pet is having trouble breathing, bleeding heavily, seizing or showing signs of poisoning, go to the nearest 24-hour emergency veterinary hospital rather than waiting for our office to open."
+      }
+    ]
+  },
+  "booking": {
+    "eyebrow": "Request a visit",
+    "title": "Tell us about your pet",
+    "intro": "Send a request and we will follow up to confirm a time. Prefer to talk? Call (386) 437-6075 or message us on WhatsApp at +1 386 437 6075.",
+    "serviceOptions": [
+      "Wellness exam",
+      "Vaccinations",
+      "Puppy or kitten visit",
+      "Senior care",
+      "Dental care",
+      "Diagnostics or surgery",
+      "Boarding",
+      "Grooming or bathing",
+      "House call",
+      "Pharmacy or food refill",
+      "Something else"
+    ],
+    "timeOptions": ["Morning (9am - 12pm)", "Afternoon (12pm - 4pm)", "Late afternoon (4pm - 6pm)", "Any time that day"],
+    "note": "This form opens WhatsApp with your details ready to send. It does not confirm an appointment on its own. Please call for urgent or same-day concerns.",
+    "success": {
+      "title": "Your request is ready",
+      "text": "WhatsApp should open in a new tab with your message. If it does not, use the button below to send it, or call the hospital directly."
+    }
+  },
+  "visit": {
+    "eyebrow": "Visit us",
+    "title": "Easy to find, just off I-95",
+    "intro": "We are on Caroline Street in Bunnell, a short drive from Palm Coast, Flagler Beach and Ormond Beach.",
+    "hours": [
+      { "day": "Monday", "time": "9:00 AM - 6:00 PM", "open": true },
+      { "day": "Tuesday", "time": "9:00 AM - 6:00 PM", "open": true },
+      { "day": "Wednesday", "time": "9:00 AM - 1:00 PM", "open": true },
+      { "day": "Thursday", "time": "9:00 AM - 6:00 PM", "open": true },
+      { "day": "Friday", "time": "9:00 AM - 6:00 PM", "open": true },
+      { "day": "Saturday", "time": "9:00 AM - 1:00 PM", "open": true },
+      { "day": "Sunday", "time": "Closed", "open": false }
+    ],
+    "mapImage": "images/client/directions-map.jpg",
+    "mapAlt": "Illustrated directions map showing the hospital near I-95 Exit 278",
+    "mapCaption": "Coming from I-95, take Exit 278 and follow the signs toward Old Dixie Highway."
+  },
+  "footer": {
+    "about": "Dixie Commons Animal Hospital is a family owned veterinary practice in Bunnell, Florida. Dr. Janet Brown, Keith, Katie and the team have cared for pets along the Flagler coast since 2011.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          { "label": "Our family", "href": "#family" },
+          { "label": "Services", "href": "#services" },
+          { "label": "Care guides", "href": "#care" },
+          { "label": "Visit us", "href": "#visit" }
+        ]
+      },
+      {
+        "title": "Services",
+        "links": [
+          { "label": "Wellness and vaccines", "href": "#services" },
+          { "label": "Surgery and dentistry", "href": "#services" },
+          { "label": "Boarding and grooming", "href": "#services" },
+          { "label": "House calls", "href": "#services" }
+        ]
+      }
+    ],
+    "copyright": "Dixie Commons Animal Hospital. All rights reserved.",
+    "disclaimer": "This website is a preview built for the practice. It is not a substitute for veterinary advice. Please call the hospital for medical questions or emergencies."
+  }
+}
